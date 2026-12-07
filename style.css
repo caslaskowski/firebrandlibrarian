@@ -207,7 +207,10 @@ img { max-width: 100%; }
   align-self: flex-start; font-family: var(--display); font-style: italic; font-size: .95rem;
   color: var(--red); background: var(--red-soft); border-radius: 999px; padding: .1rem .7rem;
   transform: rotate(-1.5deg);
+  position: relative; z-index: 1; text-decoration: none;
+  transition: background .15s, color .15s;
 }
+a.kind:hover, a.kind:focus-visible { background: var(--red); color: var(--paper); }
 .note-card h3 { font-size: 1.28rem; line-height: 1.22; }
 .note-card h3 a { color: var(--ink); text-decoration: none; }
 .note-card h3 a::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); }

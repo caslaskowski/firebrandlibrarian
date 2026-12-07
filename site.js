@@ -80,6 +80,14 @@
       var h = (location.hash || '').replace('#', '');
       var ok = Array.prototype.some.call(chips, function (c) { return c.getAttribute('data-track') === h; });
       applyFilter(ok ? h : 'all', false);
+      /* a link straight to one project (#scildb etc.): show it, open it, bring it into view */
+      var target = !ok && h ? document.getElementById(h) : null;
+      if (target && target.classList.contains('project')) {
+        target.classList.add('open');
+        var t = target.querySelector('.project-toggle');
+        if (t) t.setAttribute('aria-expanded', 'true');
+        target.scrollIntoView({ block: 'center' });
+      }
     }
     window.addEventListener('hashchange', fromHash);
     fromHash();
