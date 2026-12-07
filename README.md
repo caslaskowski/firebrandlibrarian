@@ -21,7 +21,8 @@ firebrandlibrarian.com, as plain HTML, CSS, and one small JavaScript file, hoste
 
 ```
 index.html               Home
-projects.html            Projects (filterable, expanding cards)
+projects.html            Spotlight (filterable, expanding cards)
+builds.html              Builds: websites, databases, maps, code
 speaking.html            Speaking
 character-sheet.html     CV
 cv.html                  redirect → character-sheet.html

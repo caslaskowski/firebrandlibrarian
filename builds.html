@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Builds — Firebrand Librarian</title>
+<meta name="description" content="Websites, databases, maps, and code built by Cas Laskowski: the Supreme Court Indian Law Database, the University of Arizona Land-Grant Project maps, a light pollution law database, and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..900,0..100,0..1;1,9..144,400..900,0..100,0..1&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=5">
+<link rel="icon" href="images/cropped-cropped-fblogo-circle.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="images/cropped-cropped-fblogo-circle.png" alt="" width="44" height="44">
+      <span class="wordmark">
+        <span class="name"><span>Firebrand</span> Librarian</span>
+        <span class="beta">Constantly in beta.</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="lines" aria-hidden="true"><i></i><i></i></span> Poke around
+    </button>
+  </div>
+  <nav class="site-nav" id="site-nav" aria-label="Primary">
+    <div class="wrap">
+      <a href="projects.html"><span class="label">Spotlight</span><span class="desc">Highlights from across my work</span></a>
+      <a href="publications.html"><span class="label">Publications</span><span class="desc">Books, chapters, reports, articles</span></a>
+      <a href="builds.html" aria-current="page"><span class="label">Builds</span><span class="desc">Websites, databases, and maps</span></a>
+      <a href="speaking.html"><span class="label">Speaking</span><span class="desc">Talks, panels, workshops, podcasts</span></a>
+      <a href="course-materials.html"><span class="label">Teaching</span><span class="desc">Courses, textbook, tools, guides</span></a>
+      <a href="blog.html"><span class="label">Marginalia <span>(blog)</span></span><span class="desc">Notes since 2016</span></a>
+      <a href="character-sheet.html"><span class="label">Character Sheet <span>(CV)</span></span><span class="desc">The abbreviated record, plus the full download</span></a>
+      <a href="contact.html"><span class="label">Contact</span><span class="desc">Email and speaking enquiries</span></a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <div class="page-head">
+      <h1>Builds</h1>
+      <p class="lede wide">Some of my work does not fit neatly on a publication list. These are the websites, databases, maps, and code I have built, usually because the tool someone needed did not exist yet. Nearly all of them were built with collaborators, and each card says who and what my part was. Most are open, so go poke at them.</p>
+    </div>
+
+    <h2 id="websites" class="builds-head">Websites and databases</h2>
+    <ul class="notes builds">
+      <li class="note-card build-card" id="scildb">
+        <div class="build-media"><img src="images/projects/supreme-court-indian-law-database.jpg" alt="Supreme Court Indian Law Database home page showing 679 cases and a chart of cases by decade" loading="lazy" style="object-position: top"></div>
+        <span class="kind">Database</span>
+        <h3><a href="https://scildb.com" target="_blank" rel="noopener">Supreme Court Indian Law Database</a></h3>
+        <p class="when">2026 · with Keith Richotte</p>
+        <p class="blurb">Every federal Indian law case the Supreme Court has decided, 679 of them from 1810 to 2024, with how each justice voted. Professor Richotte and his research assistants built the dataset. I provided the data engineering and technical advising, then built the website and database that make it public (AI-assisted coding).</p>
+      </li>
+      <li class="note-card build-card" id="light-pollution">
+        <span class="kind">Database</span>
+        <h3><a href="https://idadb.cals.arizona.edu/" target="_blank" rel="noopener">Light Pollution Law Database</a></h3>
+        <p class="when">Ongoing · with DarkSky International</p>
+        <p class="blurb">A nationwide database of light pollution laws for advocates and scholars, with a companion web map. It is now being rebuilt around an agentic workflow that keeps the primary authority current.</p>
+        <p class="build-links"><a href="https://idadb.cals.arizona.edu/" target="_blank" rel="noopener">Database</a><a href="https://experience.arcgis.com/experience/f822e206d30b43fba5551e1ad7ee4531/page/Search-Codes-%26-Ordinances/" target="_blank" rel="noopener">Web map</a></p>
+      </li>
+      <li class="note-card build-card" id="workbench">
+        <div class="build-media"><img src="images/projects/the-workbench.jpg" alt="Home page of The Workbench: “Train a language model. Right now. In this tab.”" loading="lazy" style="object-position: top"></div>
+        <span class="kind">Website</span>
+        <h3><a href="https://caslaskowski.github.io/ai-workbench/" target="_blank" rel="noopener">The Workbench</a></h3>
+        <p class="when">2026</p>
+        <p class="blurb">The companion site for Law Practice in the Age of AI &amp; Big Data. Students train tiny language models right in the browser and see exactly how training data shapes what comes out.</p>
+      </li>
+      <li class="note-card build-card" id="question-method-site">
+        <span class="kind">Website</span>
+        <h3><a href="https://caslaskowski.github.io/legal_research_interactive/index.html" target="_blank" rel="noopener">Question Method companion site</a></h3>
+        <p class="when">2026</p>
+        <p class="blurb">Interactive modules for every chapter of <em>The Question Method of Legal Research</em>: rank the authorities, run the citator, catch the fabricated citation. Interactive textbooks follow in 2027.</p>
+      </li>
+      <li class="note-card build-card" id="medical-debt">
+        <div class="build-media"><img src="images/projects/medical-debt-policy-scorecard.jpg" alt="Medical Debt Policy Scorecard home page with a color-coded map of state rankings" loading="lazy" style="object-position: top left"></div>
+        <span class="kind">Website</span>
+        <h3><a href="https://medicaldebtpolicyscorecard.org/" target="_blank" rel="noopener">Medical Debt Policy Scorecard</a></h3>
+        <p class="when">2023 · with Innovation for Justice</p>
+        <p class="blurb">A ranking of all 50 states’ medical debt consumer protections, cited in legislative debate and advocacy in North Carolina, Maryland, and New Jersey. I co-taught the course that built it, oversaw the legal research and empirical analysis, and facilitated the website development.</p>
+      </li>
+      <li class="note-card build-card" id="duke-website">
+        <span class="kind">Website</span>
+        <h3>Duke Law Library website features</h3>
+        <p class="when">2016 to 2021</p>
+        <p class="blurb">Custom HTML and JavaScript for the redesigned Goodson Law Library website, including a live open-hours table and a searchable, filterable database list.</p>
+      </li>
+    </ul>
+
+    <h2 id="maps" class="builds-head">Maps and GIS</h2>
+    <ul class="notes builds">
+      <li class="note-card build-card" id="land-grant">
+        <div class="build-media"><img src="images/projects/ua-land-grant-history.jpg" alt="University of Arizona Land-Grant Project title over the Tucson skyline at dusk" loading="lazy" style="object-position: 50% 30%"></div>
+        <span class="kind">Maps</span>
+        <h3><a href="https://storymaps.arcgis.com/stories/913da25f6c3d46658690c3800bfef48e" target="_blank" rel="noopener">University of Arizona Land-Grant Project</a></h3>
+        <p class="when">2024</p>
+        <p class="blurb">I built the dataset and every map, converting BLM records to show more than 750,000 acres of state-selected land over historical maps of Indigenous lands. The project examines how the University was enriched by the 19th-century dispossession of Native nations’ land. Two AALL awards in 2024.</p>
+        <p class="build-links"><a href="https://storymaps.arcgis.com/stories/913da25f6c3d46658690c3800bfef48e" target="_blank" rel="noopener">Story map</a><a href="https://lawlibrary.arizona.edu/special-projects/university-arizona-land-grant-history" target="_blank" rel="noopener">Project page</a></p>
+      </li>
+      <li class="note-card build-card" id="public-housing">
+        <span class="kind">Web app</span>
+        <h3>Public housing web app</h3>
+        <p class="when">Duke Law</p>
+        <p class="blurb">An interactive ArcGIS web application mapping local public housing, built for a Duke Law clinic.</p>
+      </li>
+    </ul>
+
+    <h2 id="code" class="builds-head">Code and prototypes</h2>
+    <ul class="notes builds">
+      <li class="note-card build-card" id="clinic-ml">
+        <span class="kind">Code</span>
+        <h3>Offline machine learning for legal clinics</h3>
+        <p class="when">University of Arizona</p>
+        <p class="blurb">Machine learning code that runs entirely offline, so clinics can use it on client matters without sending confidential information to an outside service (AI-assisted coding).</p>
+      </li>
+      <li class="note-card build-card" id="audio-nlp">
+        <span class="kind">Prototype</span>
+        <h3>Audio findability prototype</h3>
+        <p class="when">2022 · Laboratory for Analytic Sciences</p>
+        <p class="blurb">As a faculty fellow at the Summer Conference on Applied Data Science, I used natural language processing to summarize automatically transcribed audio files, prototyping a system to help analysts find the recordings that matter.</p>
+      </li>
+    </ul>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="beta-line">Want a librarian at your next panel, keynote, or workshop?
+      <small>Speaking enquiries and questions welcome: <a href="mailto:claskowski@arizona.edu">claskowski@arizona.edu</a></small>
+    </p>
+    <div class="foot-links">
+      <a href="https://www.linkedin.com/in/caslaskowski/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <div class="wrap">
+      <span>&copy; Firebrand Librarian</span>
+    </div>
+  </div>
+</footer>
+<script src="site.js?v=2"></script>
+</body>
+</html>
