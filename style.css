@@ -222,6 +222,7 @@ a.kind:hover, a.kind:focus-visible { background: var(--red); color: var(--paper)
 .page-head { padding: 3rem 0 1.4rem; }
 .page-head h1 { margin-bottom: .6rem; }
 .page-head .lede { font-size: 1.22rem; color: #3d352d; max-width: 64ch; margin: 0; }
+.page-head .lede.wide { max-width: none; }
 .page-head .lede em { font-family: var(--display); font-size: 1.05em; }
 
 /* ===================== PROJECTS ===================== */
